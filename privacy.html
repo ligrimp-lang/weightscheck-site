@@ -25,11 +25,16 @@ have one (App Store Review Guideline 5.1.1(i)), not because there is much to dis
 <p>Nothing. There is no account, no sign-in, no analytics, no advertising, no crash
 reporting and no third-party code of any kind in this app.</p>
 
-<h2>Network access</h2>
+<h2>iCloud</h2>
 
-<p>The app makes <strong>no network requests</strong>. It contains no networking code at
-all. Nothing you enter can leave your device, because there is no mechanism by which it
-could.</p>
+<p>When your iPhone is signed in to iCloud, your library is kept in step with your own
+<strong>private iCloud database</strong> through Apple's CloudKit, in the container shared
+by the Diver.Today apps (iCloud.net.ismailov.divertoday). That is how it reaches your other
+devices, and how our other apps — Dive log, for one — can show a configuration you pick
+there. It is stored by Apple under your Apple Account; we have no access to it and run no
+server. Signed out of iCloud, the app works exactly the same on the one iPhone. The app
+makes no other network requests. The Diver.Today apps share this container; the whole
+family's statement is at <a href="https://diver.today/privacy/">diver.today/privacy</a>.</p>
 
 <h2>What is stored, and where</h2>
 
@@ -44,25 +49,23 @@ could.</p>
   <li><strong>Your deleted items</strong> — gear and configurations you remove wait in a
   trash bin on the phone, so a deletion can be undone before the app clears them.</li>
   <li><strong>Your settings</strong> — units, and the body figures you chose to give: your
-  weight, and optionally height, sex and age. These are used only to work out a starting
-  estimate and to carry a recorded check into different water. They are never printed back
-  at you and never leave the phone.</li>
+  weight, height and sex. These are used only to work out a starting estimate and to carry
+  a recorded check into different water. With iCloud they go to your own iCloud with the
+  rest of your library, and nowhere else.</li>
 </ul>
 
-<p>All of it is written inside the app's own storage on your iPhone. It is included in your
-device backup, so restoring a new phone brings it back. If you back your phone up to iCloud,
-Apple's backup includes it — that is between you and Apple, and it is how your data follows
-you to a new device.</p>
+<p>All of it is written inside the app's own storage on your iPhone, and — when you are
+signed in to iCloud — in your private iCloud database as described above. It is also
+included in your device backup.</p>
 
 <h2>Deleting it</h2>
 
 <p>Anything you delete in the app waits in Settings &rsaquo; Recently deleted until you clear it
 out yourself. Nothing empties itself on a timer: restore an item from there, delete one for
 good, or empty the whole section in one action.
-Deleting the app removes everything it stored with it. The one copy that outlives that is
-the one inside your own device backup: it is Apple's, held under your account, and deleting
-the app does not reach into it. Nothing is ever sent to us either way, because there is no
-"us" to send it to.</p>
+Deleting the app removes what it stored on the iPhone. Your iCloud copy stays under your
+Apple Account until you remove it in the Settings app (your name › iCloud › Manage Storage),
+and your device backup is Apple's too. Nothing is ever sent to us either way.</p>
 
 <h2>Children</h2>
 

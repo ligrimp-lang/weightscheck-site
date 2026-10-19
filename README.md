@@ -5,9 +5,9 @@ for iPhone. Plain static HTML, served by GitHub Pages from `main` / root — the
 arrangement as `turnpressure-site` and `timetosurface-site` in the planners' repository. No
 build step.
 
-- <https://ligrimp-lang.github.io/weightscheck-site/>
-- <https://ligrimp-lang.github.io/weightscheck-site/privacy.html>
-- <https://ligrimp-lang.github.io/weightscheck-site/support.html>
+- <https://diver.today/weightscheck-site/>
+- <https://diver.today/weightscheck-site/privacy.html>
+- <https://diver.today/weightscheck-site/support.html>
 
 Apple requires the first two to be reachable at public URLs — a privacy policy under
 Guideline 5.1.1(i) even though this app collects nothing, and a support URL on the listing. A

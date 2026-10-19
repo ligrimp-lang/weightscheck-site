@@ -15,7 +15,7 @@
   <p>Weights Check — diver weighting library</p>
 </header>
 
-<p class="updated">Last updated: 3 September 2026</p>
+<p class="updated">Last updated: 19 October 2026</p>
 
 <p>Weights Check collects nothing. This document exists because Apple requires every app to
 have one (App Store Review Guideline 5.1.1(i)), not because there is much to disclose.</p>
@@ -31,7 +31,9 @@ reporting and no third-party code of any kind in this app.</p>
 <strong>private iCloud database</strong> through Apple's CloudKit, in the container shared
 by the Diver.Today apps (iCloud.net.ismailov.divertoday). That is how it reaches your other
 devices, and how our other apps — Dive log, for one — can show a configuration you pick
-there. It is stored by Apple under your Apple Account; we have no access to it and run no
+there. When you link a dive to a configuration in Dive log, Dive log writes the dive's date and
+start time, site name, deepest depth and duration to the same place, and this app shows them on
+that configuration; it only reads them. It is stored by Apple under your Apple Account; we have no access to it and run no
 server. Signed out of iCloud, the app works exactly the same on the one iPhone. The app
 makes no other network requests. The Diver.Today apps share this container; the whole
 family's statement is at <a href="https://diver.today/privacy/">diver.today/privacy</a>.</p>
@@ -46,6 +48,9 @@ family's statement is at <a href="https://diver.today/privacy/">diver.today/priv
   threshold.</li>
   <li><strong>Your recorded weight checks</strong> — the date, the water, the rig, the
   pressure you had left, the lead you carried and whatever you wrote about how it went.</li>
+  <li><strong>Dives linked in Dive log</strong> — when you use Dive log and link a dive to a
+  configuration, its date, site, deepest depth and duration, read from your iCloud and shown on that
+  configuration. Weights Check never changes them.</li>
   <li><strong>Your deleted items</strong> — gear and configurations you remove wait in a
   trash bin on the phone, so a deletion can be undone before the app clears them.</li>
   <li><strong>Your settings</strong> — units, and the body figures you chose to give: your

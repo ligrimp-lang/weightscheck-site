@@ -1,130 +1,44 @@
-/* Four & Six — the smallest site that satisfies Apple and doesn't embarrass the app. */
-
-:root {
-  --ink: #e8e6e1;
-  --ink-dim: #9c9892;
-  --bg: #0e0f12;
-  --rule: #24262b;
-  --accent: #7fa9c9;
-}
-
+/* Written by diver_today/tools/app-site-style.py: the look every Diver.Today page shares. Change it there. */
+:root { color-scheme: light dark; --page: #f2f6fa; --card: #fff; --rule: #d8e2ec; --tile: #e3edf7; --water: #d2e8f7; --band: #1f5c99; --band-2: #bfe0f7; --ink: #0b1724; --dim: #475769; --accent: #0b64b8; --on-accent: #fff; }
+@media (prefers-color-scheme: dark) { :root { --page: #0a1119; --card: #121c27; --rule: #26384b; --tile: #182a3e; --water: #123552; --band: #154573; --band-2: #bfe0f7; --ink: #eef5fa; --dim: #a6b6c7; --accent: #6db4f5; --on-accent: #061218; } }
 * { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; padding: 0 20px 72px; background: var(--page); color: var(--ink); font: 400 20px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+main, .home { max-width: 940px; margin: 0 auto; }
+h1, h2, h3, .home { font-family: Bahnschrift, sans-serif-condensed, system-ui, "Arial Narrow", sans-serif; font-stretch: 75%; font-weight: 400; letter-spacing: 0; text-wrap: balance; }
+.home { padding: 18px 4px; font-size: 32px; line-height: 1.1; }
+.home a { color: var(--ink); text-decoration: none; }
+.home b { font-weight: 400; color: var(--accent); }
 
-html {
-  -webkit-text-size-adjust: 100%;
-}
+/* the app's own colour, its icon and its name */
+header { margin: 0 0 32px; padding: clamp(28px, 5vw, 56px); border-radius: clamp(30px, 4vw, 44px); background: var(--band); color: #fff; }
+header::before { content: ""; display: block; width: 104px; height: 104px; margin: 0 0 28px; border-radius: 22.5%; background: url(/img/weights-check.png) center / cover; box-shadow: 0 0 0 1px rgba(255, 255, 255, .2); }
+h1 { margin: 0; font-size: clamp(50px, 9.4vw, 100px); line-height: .94; }
+header p { margin: 14px 0 0; color: var(--band-2); font-size: clamp(20px, 2.6vw, 25px); line-height: 1.3; }
 
-body {
-  margin: 0;
-  padding: 0 1.5rem 6rem;
-  background: var(--bg);
-  color: var(--ink);
-  font: 400 17px/1.65 ui-serif, "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
-  -webkit-font-smoothing: antialiased;
-}
+h2 { margin: 1.5em 0 .45em; font-size: clamp(36px, 5vw, 52px); line-height: 1; }
+h3 { margin: 1.5em 0 .35em; font-size: clamp(27px, 3.4vw, 34px); line-height: 1.1; }
+p { margin: 0 0 1.1em; text-wrap: pretty; }
+ul, ol { margin: 0 0 1.3em; padding: 6px 28px; border: 1px solid var(--rule); border-radius: 28px; background: var(--card); list-style: none; }
+li { padding: 15px 0; border-top: 1px solid var(--rule); font-size: 19px; line-height: 1.5; text-wrap: pretty; }
+li:first-child { border-top: 0; }
+li strong { font-weight: 500; }
+strong { font-weight: 500; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 8px; }
+code { padding: 2px 7px; border-radius: 8px; background: var(--tile); font-size: .82em; overflow-wrap: anywhere; }
+.dim, .updated, .cta-note { color: var(--dim); font-size: 17px; line-height: 1.45; }
 
-main {
-  max-width: 34rem;
-  margin: 0 auto;
-}
+.cta { margin: 0 0 14px; }
+.cta a { display: inline-flex; align-items: center; min-height: 68px; padding: 10px 32px; border-radius: 18px; background: var(--accent); color: var(--on-accent); font-size: 21px; text-decoration: none; }
+.cta a:hover { filter: brightness(1.08); }
+.cta-note { margin: 0 0 28px; }
+nav { display: flex; flex-wrap: wrap; gap: 10px 24px; margin: 28px 0; }
+img { max-width: 100%; height: auto; }
+.shot img, img.shot { border-radius: 32px; border: 1px solid var(--rule); }
+hr { margin: 2.5em 0; border: 0; border-top: 1px solid var(--rule); }
 
-header {
-  padding: 5rem 0 3rem;
-  border-bottom: 1px solid var(--rule);
-  margin-bottom: 3rem;
-}
-
-header p {
-  color: var(--ink-dim);
-  margin: 0.4rem 0 0;
-}
-
-h1 {
-  font-size: 1.9rem;
-  font-weight: 400;
-  letter-spacing: 0.01em;
-  margin: 0;
-}
-
-h2 {
-  font-size: 1.15rem;
-  font-weight: 600;
-  margin: 2.75rem 0 0.75rem;
-  letter-spacing: 0.01em;
-}
-
-p, li { color: var(--ink); }
-
-a {
-  color: var(--accent);
-  text-decoration-thickness: 1px;
-  text-underline-offset: 3px;
-}
-
-a:hover { color: var(--ink); }
-
-ul { padding-left: 1.2rem; }
-li { margin-bottom: 0.6rem; }
-
-.dim { color: var(--ink-dim); }
-
-.updated {
-  color: var(--ink-dim);
-  font-size: 0.9rem;
-  font-style: italic;
-}
-
-/* The one thing on the page that is asking for something. Quiet, but unmissable. */
-.cta {
-  margin: 2.75rem 0 0;
-}
-
-.cta a {
-  display: inline-block;
-  padding: 0.7rem 1.4rem;
-  border: 1px solid var(--accent);
-  border-radius: 999px;
-  color: var(--accent);
-  text-decoration: none;
-  letter-spacing: 0.01em;
-}
-
-.cta a:hover {
-  background: var(--accent);
-  color: var(--bg);
-}
-
-.cta-note {
-  margin: 0.9rem 0 0;
-  color: var(--ink-dim);
-  font-size: 0.9rem;
-}
-
-nav {
-  margin-top: 2rem;
-  font-size: 0.95rem;
-}
-
-nav a { margin-right: 1.5rem; }
-
-footer {
-  margin-top: 4.5rem;
-  padding-top: 1.75rem;
-  border-top: 1px solid var(--rule);
-  color: var(--ink-dim);
-  font-size: 0.9rem;
-}
-
-footer a { color: var(--ink-dim); }
-
-hr {
-  border: 0;
-  border-top: 1px solid var(--rule);
-  margin: 3rem 0;
-}
-
-h3 {
-  font-size: 1rem;
-  font-weight: 600;
-  margin: 2.25rem 0 0.6rem;
-}
+footer { margin: 56px 0 0; color: var(--dim); font-size: 16px; line-height: 1.5; }
+footer p { margin: 0 0 8px; }
+footer a { color: inherit; }
+@media (max-width: 560px) { .cta a { display: flex; justify-content: center; } ul, ol { padding: 4px 20px; border-radius: 24px; } }

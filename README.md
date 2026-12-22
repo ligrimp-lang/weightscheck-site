@@ -1,6 +1,6 @@
 # weightscheck-site
 
-The landing, privacy and support pages for **Weights Check**, the diver weighting library
+The landing, privacy and support pages for **Diver Balance Rig**, the diver weighting library
 for iPhone. Plain static HTML, served by GitHub Pages from `main` / root — the same
 arrangement as `turnpressure-site` and `timetosurface-site` in the planners' repository. No
 build step.

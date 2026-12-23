@@ -1,6 +1,5 @@
 /* Written by diver_today/tools/app-site-style.py: the look every Diver.Today page shares. Change it there. */
-:root { color-scheme: light dark; --page: #f2f6fa; --card: #fff; --rule: #d8e2ec; --tile: #e3edf7; --water: #d2e8f7; --band: #1f5c99; --band-2: #bfe0f7; --ink: #0b1724; --dim: #475769; --accent: #0b64b8; --on-accent: #fff; }
-@media (prefers-color-scheme: dark) { :root { --page: #0a1119; --card: #121c27; --rule: #26384b; --tile: #182a3e; --water: #123552; --band: #154573; --band-2: #bfe0f7; --ink: #eef5fa; --dim: #a6b6c7; --accent: #6db4f5; --on-accent: #061218; } }
+:root { color-scheme: only light; --page: #f2f6fa; --card: #fff; --rule: #d8e2ec; --tile: #e3edf7; --water: #d2e8f7; --band: #1f5c99; --band-2: #bfe0f7; --ink: #0b1724; --dim: #475769; --accent: #0b64b8; --on-accent: #fff; }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 body { margin: 0; padding: 0 20px 72px; background: var(--page); color: var(--ink); font: 400 20px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; -webkit-font-smoothing: antialiased; }
